@@ -1,0 +1,14 @@
+# Ignore virtual environments
+venv/
+env/
+
+# Ignore cache files
+__pycache__/
+*.pyc
+
+# Ignore heavy document formats to protect the 1MB limit
+*.pdf
+*.docx
+
+# Ignore environment variables (API Keys)
+.env
